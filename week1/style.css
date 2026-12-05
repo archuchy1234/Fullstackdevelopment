@@ -1,0 +1,394 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+/* HEADER */
+header{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+/* NAVIGATION */
+nav{
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    list-style:none;
+    gap:15px;
+    padding:15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    padding:10px 15px;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    background:#2563eb;
+}
+
+/* GRID LAYOUT */
+.layout{
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:25px;
+    padding:25px;
+}
+
+/* MAIN */
+main{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* HERO */
+.hero{
+    background:#dbeafe;
+    padding:30px;
+    border-radius:10px;
+}
+
+.hero h2{
+    color:#1e3a8a;
+    margin-bottom:15px;
+    border:none;
+}
+
+/* SECTIONS */
+section{
+    margin-bottom:40px;
+}
+
+section h2{
+    color:#ea580c;
+    border-bottom:3px solid #ea580c;
+    padding-bottom:8px;
+    margin-bottom:25px;
+}
+
+/* COURSE CARDS */
+.course-grid{
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    flex:1 1 280px;
+    max-width:320px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    border:1px solid #ddd;
+    text-align:center;
+    transition:0.3s;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#1e3a8a;
+    margin:15px 0;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+/* RESOURCES */
+#resources{
+    text-align:center;
+}
+
+#resources article{
+    max-width:700px;
+    margin:0 auto 30px;
+}
+
+#resources h3{
+    margin-bottom:15px;
+}
+
+#resources ul{
+    display:inline-block;
+    text-align:left;
+    padding-left:30px;
+}
+
+/* NOTES */
+#notes{
+    text-align:center;
+}
+
+#notes ul{
+    display:inline-block;
+    text-align:left;
+    padding-left:30px;
+}
+
+/* ASSIGNMENTS */
+#assignments{
+    text-align:center;
+}
+
+#assignments article{
+    max-width:700px;
+    margin:auto;
+}
+
+#assignments h3{
+    margin-bottom:20px;
+}
+
+#assignments ol{
+    display:inline-block;
+    text-align:left;
+    padding-left:35px;
+}
+
+/* LIBRARY */
+#library{
+    text-align:center;
+}
+
+#library ul{
+    display:inline-block;
+    text-align:left;
+    padding-left:30px;
+}
+
+/* EXAM */
+#exam{
+    text-align:center;
+}
+
+#exam ul{
+    display:inline-block;
+    text-align:left;
+    padding-left:30px;
+}
+
+/* COMMON CARDS */
+#resources,
+#notes,
+#assignments,
+#library,
+#exam{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+
+/* FIGURE */
+figure{
+    text-align:center;
+}
+
+figure img{
+    width:100%;
+    max-width:700px;
+    border-radius:10px;
+}
+
+figcaption{
+    margin-top:10px;
+    font-style:italic;
+}
+
+/* VIDEO & AUDIO */
+video,
+audio{
+    width:100%;
+    margin-top:10px;
+}
+
+/* LISTS */
+ul,
+ol{
+    padding-left:20px;
+    margin-top:10px;
+}
+
+li{
+    margin-bottom:12px;
+}
+
+/* LINKS */
+a{
+    color:#2563eb;
+}
+
+a:hover{
+    color:#ea580c;
+}
+
+/* SIDEBAR */
+aside{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    height:fit-content;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+aside h2{
+    color:#ea580c;
+    margin-bottom:15px;
+}
+
+aside ul,
+aside ol{
+    margin-bottom:25px;
+}
+
+/* FOOTER */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+footer p{
+    margin:8px 0;
+}
+
+footer a{
+    color:#60a5fa;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:#f97316;
+}
+
+/* TABLET */
+@media(max-width:992px){
+
+    .layout{
+        grid-template-columns:1fr;
+    }
+
+    aside{
+        order:-1;
+    }
+
+    header h1{
+        font-size:2.5rem;
+    }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .course-grid{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:100%;
+        max-width:100%;
+    }
+
+    #resources ul,
+    #notes ul,
+    #library ul,
+    #exam ul,
+    #assignments ol{
+        display:block;
+        width:100%;
+        max-width:400px;
+        margin:auto;
+    }
+
+    main,
+    aside{
+        padding:15px;
+    }
+
+    header h1{
+        font-size:2rem;
+    }
+
+    section h2{
+        font-size:1.5rem;
+    }
+}
+
+/* SMALL MOBILE */
+@media(max-width:480px){
+
+    header{
+        padding:20px;
+    }
+
+    header h1{
+        font-size:1.7rem;
+    }
+
+    .hero{
+        padding:20px;
+    }
+
+    section h2{
+        font-size:1.3rem;
+    }
+}
